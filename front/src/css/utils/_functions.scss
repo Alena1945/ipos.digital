@@ -1,0 +1,5 @@
+@function rem($fz) {
+  $rem: $fz / 16;
+
+  @return $rem+rem;
+};

@@ -1,0 +1,31 @@
+h1, h2, h3, h4, h5, h6  {
+  font-weight: var(--fw-bold);
+  line-height: var(--title-line-height);
+  font-feature-settings: 'clig' off, 'liga' off;
+  margin-top: 0;
+  margin-bottom: 0;
+
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: var(--base-fs);
+  line-height: var(--base-lh);
+  @include phone {
+    font-size: 14px;
+  }
+}
+div,span,a {
+  font-size: var(--base-fs);
+  line-height: var(--base-lh);
+}
+
+h1 {
+  font-size: var(--fz-h1);
+  @include phone {
+    font-size: var(--fz-h1-mob);
+  }
+}
+
+

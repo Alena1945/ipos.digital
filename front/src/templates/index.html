@@ -1,0 +1,113 @@
+@@include('../partials/header.html')
+<main class="page">
+    <section class="select-page" data-module="select-page">
+        <div class="container">
+            <div class="select-page__filters">
+                <div class="select-page__field">
+                    <div class="select-page__label">Выпадающий список_1</div>
+
+                    <div
+                            class="select-page__dropdown dropdown dropdown--placeholder"
+                            data-dd
+                            data-behavior="append-value-to-title"
+                            aria-label="Выпадающий список 1"
+                    >
+                        <button
+                                class="dropdown__control"
+                                type="button"
+                                data-dd-control
+                                aria-haspopup="listbox"
+                                aria-expanded="false"
+                        >
+                            <span class="dropdown__value" data-dd-value>Выберите параметр</span>
+                            <span class="dropdown__chevron" aria-hidden="true"></span>
+                        </button>
+
+                        <ul class="dropdown__menu" data-dd-menu role="listbox" tabindex="-1">
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="RU" data-text="Параметр 1">
+                                <span class="dropdown__flag" aria-hidden="true">🇷🇺</span>
+                                <span class="dropdown__text">Параметр 1</span>
+                            </li>
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="BR" data-text="Параметр 2">
+                                <span class="dropdown__flag" aria-hidden="true">🇧🇷</span>
+                                <span class="dropdown__text">Параметр 2</span>
+                            </li>
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="CN" data-text="Параметр 3">
+                                <span class="dropdown__flag" aria-hidden="true">🇨🇳</span>
+                                <span class="dropdown__text">Параметр 3</span>
+                            </li>
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="AR" data-text="Параметр 4">
+                                <span class="dropdown__flag" aria-hidden="true">🇦🇷</span>
+                                <span class="dropdown__text">Параметр 4</span>
+                            </li>
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="BY" data-text="Параметр 5">
+                                <span class="dropdown__flag" aria-hidden="true">🇧🇾</span>
+                                <span class="dropdown__text">Параметр 5</span>
+                            </li>
+                        </ul>
+
+                        <input class="dropdown__hidden" type="hidden" name="select1" data-dd-hidden />
+                    </div>
+                </div>
+
+                <div class="select-page__field">
+                    <div class="select-page__label">Выпадающий список_2</div>
+
+                    <div
+                            class="select-page__dropdown dropdown"
+                            data-dd
+                            data-behavior="alert-text"
+                            aria-label="Выпадающий список 2"
+                    >
+                        <button
+                                class="dropdown__control"
+                                type="button"
+                                data-dd-control
+                                aria-haspopup="listbox"
+                                aria-expanded="false"
+                        >
+                            <span class="dropdown__value" data-dd-value>
+                              <span class="dropdown__value-text">Параметр 1</span>
+                            </span>
+                            <span class="dropdown__chevron" aria-hidden="true"></span>
+                        </button>
+
+                        <ul class="dropdown__menu" data-dd-menu role="listbox" tabindex="-1">
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="p1" data-text="Параметр 1">
+                                <span class="dropdown__flag" aria-hidden="true">🇷🇺</span>
+                                <span class="dropdown__text">Параметр 1</span>
+                            </li>
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="p2" data-text="Параметр 2">
+                                <span class="dropdown__flag" aria-hidden="true">🇧🇷</span>
+                                <span class="dropdown__text">Параметр 2</span>
+                            </li>
+                            <li class="dropdown__option" role="option" tabindex="-1" data-value="p3" data-text="Параметр 3">
+                                <span class="dropdown__flag" aria-hidden="true">🇨🇳</span>
+                                <span class="dropdown__text">Параметр 3</span>
+                            </li>
+                        </ul>
+
+                        <input class="dropdown__hidden" type="hidden" name="select2" data-dd-hidden value="p1" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="select-page__content">
+                <h1 class="select-page__title h1" data-title>Заголовок</h1>
+
+                <p class="select-page__text">
+                    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+                    Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis,
+                    ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+                </p>
+
+                <p class="select-page__text">
+                    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+                    Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis,
+                    ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+@@include('../partials/footer.html')

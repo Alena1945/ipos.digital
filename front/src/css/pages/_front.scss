@@ -1,0 +1,45 @@
+.page {
+  .select-page {
+    padding-top: rem(100);
+
+    @include phone{
+      padding: rem(30);
+    }
+
+    &__filters {
+      display: grid;
+      gap: var(--gap-xl);
+      max-width: rem(392);
+    }
+
+    &__field {
+      display: grid;
+      gap: var(--gap-medium);
+    }
+
+    &__content {
+      margin-top: rem(72);
+      width: rem(704);
+
+      @include phone{
+        margin-top: rem(40);
+        width: 100%;
+      }
+    }
+
+    &__title {
+      margin-bottom: var(--gap-xl);
+      @include phone{
+        margin-bottom: rem(15);
+      }
+    }
+
+    &__text {
+      margin-bottom: rem(16);
+
+      &:last-child{
+         margin-bottom: 0;
+      }
+    }
+  }
+}

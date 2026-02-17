@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тестовое</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+
+
+  <main class="page">
+    <section class="select-page" data-module="select-page">
+      <div class="container">
+        <div class="select-page__filters">
+          <div class="select-page__field">
+            <div class="select-page__label">Выпадающий список_1</div>
+
+            <div class="select-page__dropdown dropdown dropdown--placeholder" data-dd data-behavior="append-value-to-title" aria-label="Выпадающий список 1">
+              <button class="dropdown__control" type="button" data-dd-control aria-haspopup="listbox" aria-expanded="false">
+                <span class="dropdown__value" data-dd-value>Выберите параметр</span>
+                <span class="dropdown__chevron" aria-hidden="true"></span>
+              </button>
+
+              <ul class="dropdown__menu" data-dd-menu role="listbox" tabindex="-1">
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="RU" data-text="Параметр 1">
+                  <span class="dropdown__flag" aria-hidden="true">🇷🇺</span>
+                  <span class="dropdown__text">Параметр 1</span>
+                </li>
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="BR" data-text="Параметр 2">
+                  <span class="dropdown__flag" aria-hidden="true">🇧🇷</span>
+                  <span class="dropdown__text">Параметр 2</span>
+                </li>
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="CN" data-text="Параметр 3">
+                  <span class="dropdown__flag" aria-hidden="true">🇨🇳</span>
+                  <span class="dropdown__text">Параметр 3</span>
+                </li>
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="AR" data-text="Параметр 4">
+                  <span class="dropdown__flag" aria-hidden="true">🇦🇷</span>
+                  <span class="dropdown__text">Параметр 4</span>
+                </li>
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="BY" data-text="Параметр 5">
+                  <span class="dropdown__flag" aria-hidden="true">🇧🇾</span>
+                  <span class="dropdown__text">Параметр 5</span>
+                </li>
+              </ul>
+
+              <input class="dropdown__hidden" type="hidden" name="select1" data-dd-hidden />
+            </div>
+          </div>
+
+          <div class="select-page__field">
+            <div class="select-page__label">Выпадающий список_2</div>
+
+            <div class="select-page__dropdown dropdown" data-dd data-behavior="alert-text" aria-label="Выпадающий список 2">
+              <button class="dropdown__control" type="button" data-dd-control aria-haspopup="listbox" aria-expanded="false">
+                <span class="dropdown__value" data-dd-value>
+                  <span class="dropdown__value-text">Параметр 1</span>
+                </span>
+                <span class="dropdown__chevron" aria-hidden="true"></span>
+              </button>
+
+              <ul class="dropdown__menu" data-dd-menu role="listbox" tabindex="-1">
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="p1" data-text="Параметр 1">
+                  <span class="dropdown__flag" aria-hidden="true">🇷🇺</span>
+                  <span class="dropdown__text">Параметр 1</span>
+                </li>
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="p2" data-text="Параметр 2">
+                  <span class="dropdown__flag" aria-hidden="true">🇧🇷</span>
+                  <span class="dropdown__text">Параметр 2</span>
+                </li>
+                <li class="dropdown__option" role="option" tabindex="-1" data-value="p3" data-text="Параметр 3">
+                  <span class="dropdown__flag" aria-hidden="true">🇨🇳</span>
+                  <span class="dropdown__text">Параметр 3</span>
+                </li>
+              </ul>
+
+              <input class="dropdown__hidden" type="hidden" name="select2" data-dd-hidden value="p1" />
+            </div>
+          </div>
+        </div>
+
+        <div class="select-page__content">
+          <h1 class="select-page__title h1" data-title>Заголовок</h1>
+
+          <p class="select-page__text">
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+            Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis,
+            ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+          </p>
+
+          <p class="select-page__text">
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+            Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis,
+            ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="footer">
+
+  </div>
+
+  <!-- Модалки-->
+
+  <div class="modal-wrap modal-product" id="modal-product">
+    <div class="modal-shadow"></div>
+    <div class="modal">
+      <div class="modal-cross">
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M7 6.99989L40.9411 40.941" stroke="#FBFBFB" />
+          <path d="M7 41.0001L40.9411 7.059" stroke="#FBFBFB" />
+        </svg>
+      </div>
+      <div class="modal-wrapper">
+
+      </div>
+    </div>
+  </div>
+
+
+  <script src="../../static/vendor/jq/jquery.min.js"></script>
+  <script src="../js/bundle.js"></script>
+</body>
+
+</html>

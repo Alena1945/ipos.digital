@@ -1,0 +1,136 @@
+:root {
+  // fonts
+  --ff-base: 'Roboto', sans-serif;
+
+  // font size
+  --base-fs: #{$base-fz};
+  --fz-h1: #{$fz-h1};
+  --fz-h1-mob: #{$fz-h1-mob};
+
+  // font weight
+  --fw-regular: 400;
+  --fw-bold: 600;
+
+  // line height
+  --title-line-height: rem(40);
+  --base-lh: rem(24);
+
+  // Color Base
+  --black: #{$black};
+  --white: #{$white};
+  --gray: #{$gray};
+  --light-gray: #{$light-gray};
+
+  // border radius
+  --br-small: #{$br-small};
+
+  //gap
+  --gap-xl: #{$gap-xl};
+  --gap-medium: #{$gap-medium};
+
+  // transition
+  --transition-base: all ease .4s;
+}
+
+
+* {
+  font-family: var(--ff-base);
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 0.833vw;
+  line-height: var(--base-lh);
+  font-weight: var(--fw-regular);
+  overflow-x: hidden;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  &::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+
+  @include phone {
+    font-size: 4.267vw;
+  }
+}
+
+body {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  font-size: var(--base-fs);
+  color: var(--black);
+  background: var(--white);
+  &.visible {
+    overflow: visible;
+  }
+  &::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+}
+button, html input[type=button], input[type=reset], input[type=submit]
+{
+  -webkit-appearance: none;
+
+}
+main {
+  -webkit-overflow-scrolling: touch;
+  min-height: 68vh;
+}
+
+canvas {
+  display: block; 
+}
+
+img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+button {
+    background: none;
+  padding: 0;
+
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    list-style: none;
+  }
+}
+
+
+button {
+  margin: 0;
+  border: none;
+
+}
+
+pre {
+  margin: 0;
+}
+
+
+// container
+.container {
+  width: 100%;
+  max-width: rem(1224);
+  margin: 0 auto;
+  z-index: 10;
+  position: relative;
+
+}
